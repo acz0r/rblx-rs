@@ -1,0 +1,4 @@
+/target
+/rblx-rs-bindgen/docs
+.vscode
+.env
