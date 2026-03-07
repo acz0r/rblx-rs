@@ -1,3 +1,3 @@
 [workspace]
 resolver = "3"
-members = ["rblx-rs", "rblx-rs-bindgen", "rblx-rs-macro"]
+members = ["luau", "luau-macros", "rblx-rs", "rblx-rs-bindgen", "rblx-rs-macro"]
